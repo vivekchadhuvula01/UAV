@@ -1,0 +1,26 @@
+/*
+ * PWM_Source.c
+ *
+ *  Created on: 21-May-2026
+ *      Author: Vivek chadhuvula
+ */
+
+#include "PWM_Header.h"
+
+void PWM_Settings_Init()
+{
+	PWM_Settings.TIMx 			 = TIM1;
+	PWM_Settings.TIM_Presacler   = 0; /* TIM1 freq at 144Mhz 7199 for 20Khz freq*/
+	PWM_Settings.PWM_Duty_Cycle  = 0;
+	PWM_Settings.INH_A			 = 0;
+	PWM_Settings.INH_B			 = 0;
+	PWM_Settings.INH_C 			 = 0;
+	PWM_Settings.INL_A			 = 0;
+	PWM_Settings.INL_B			 = 0;
+	PWM_Settings.INL_C			 = 0;
+}
+
+uint8_t Set_PWM(struct PWM_Struct *xPWM_Settings)
+{
+	LL_TIM_Setpre
+}

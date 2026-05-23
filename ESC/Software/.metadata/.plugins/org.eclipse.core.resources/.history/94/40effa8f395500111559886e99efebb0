@@ -1,0 +1,47 @@
+/*
+ * PWM_Header.h
+ *
+ *  Created on: 21-May-2026
+ *      Author: Vivek chadhuvula
+ */
+
+#ifndef SRC_PWM_GENARATION_PWM_HEADER_H_
+#define SRC_PWM_GENARATION_PWM_HEADER_H_
+
+#include "main.h"
+
+/*
+ * For a 3-phase ESC using 6x PWM mode on the DRV8353,
+ * you will use three timer channels to control all 6 pins :
+
+Phase A: TIM1_CH1 -> INHA | TIM1_CH1N -> INLA
+
+Phase B: TIM1_CH2 -> INHB | TIM1_CH2N -> INLB
+
+Phase C: TIM1_CH3 -> INHC | TIM1_CH3N -> INLC
+ * */
+
+struct PWM_Struct{
+	TIM_TypeDef TIMx;
+	volatile uint32_t TIM_Presacler;
+	volatile uint16_t PWM_Duty_Cycle;
+	volatile uint16_t INH_A;
+	volatile uint16_t INH_B;
+	volatile uint16_t INH_C;
+
+	volatile uint16_t INL_A;
+	volatile uint16_t INL_B;
+	volatile uint16_t INL_C;
+};
+
+extern struct PWM_Struct PWM_Settings;
+
+void PWM_Settings_Init();
+
+uint8_t Set_PWM(struct PWM_Struct *xPWM_Settings);
+
+
+
+
+
+#endif /* SRC_PWM_GENARATION_PWM_HEADER_H_ */

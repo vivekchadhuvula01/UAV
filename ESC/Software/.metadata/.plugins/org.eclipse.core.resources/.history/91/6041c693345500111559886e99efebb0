@@ -1,0 +1,20 @@
+/*
+ * PWM_Source.c
+ *
+ *  Created on: 21-May-2026
+ *      Author: Vivek chadhuvula
+ */
+
+#include "PWM_Header.h"
+
+void PWM_Settings_Init()
+{
+	PWM_Settings.TIM_Presacler   = 0;
+	PWM_Settings.PWM_Duty_Cycle  = 0;
+	PWM_Settings.INH_A			 = 0;
+	PWM_Settings.INH_B			 = 0;
+	PWM_Settings.INH_C 			 = 0;
+	PWM_Settings.INL_A			 = 0;
+	PWM_Settings.INL_B			 = 0;
+	PWM_Settings.INL_C			 = 0;
+}
