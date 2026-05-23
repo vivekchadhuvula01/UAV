@@ -68,12 +68,12 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define ADC_PH_A_Pin LL_GPIO_PIN_0
-#define ADC_PH_A_GPIO_Port GPIOB
-#define ADC_PH_B_Pin LL_GPIO_PIN_1
-#define ADC_PH_B_GPIO_Port GPIOB
-#define ADC_PH_C_Pin LL_GPIO_PIN_2
-#define ADC_PH_C_GPIO_Port GPIOB
+#define ADC_PHASE_A_Pin LL_GPIO_PIN_0
+#define ADC_PHASE_A_GPIO_Port GPIOA
+#define ADC_PHASE_B_Pin LL_GPIO_PIN_1
+#define ADC_PHASE_B_GPIO_Port GPIOA
+#define ADC_PHASE_C_Pin LL_GPIO_PIN_2
+#define ADC_PHASE_C_GPIO_Port GPIOA
 #define INL_A_Pin LL_GPIO_PIN_13
 #define INL_A_GPIO_Port GPIOB
 #define INL_B_Pin LL_GPIO_PIN_14

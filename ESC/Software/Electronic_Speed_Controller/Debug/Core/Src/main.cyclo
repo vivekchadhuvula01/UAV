@@ -1,0 +1,4 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:2034:22:LL_TIM_DisableCounter	1
+../Core/Src/main.c:74:5:main	1
+../Core/Src/main.c:133:6:SystemClock_Config	3
+../Core/Src/main.c:183:6:Error_Handler	1

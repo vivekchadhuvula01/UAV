@@ -1,0 +1,24 @@
+/*
+ * ADC_Source.c
+ *
+ *  Created on: 23-May-2026
+ *      Author: Vivek chadhuvula
+ */
+
+#include "ADC_Header.h"
+
+
+
+void ADC_Init()
+{
+	/*start calibration for internal ADC*/
+	LL_ADC_StartCalibration(ADC2, LL_ADC_SINGLE_ENDED);
+	while(LL_ADC_IsCalibrationOnGoing(ADC2) != 0 ){} /*wait till calibration complete*/
+
+	LL_ADC_StartCalibration(ADC3, LL_ADC_SINGLE_ENDED);
+	while((LL_ADC_IsCalibrationOnGoing(ADC3)) != 0) {}
+	/*Initialize ADC's*/
+	LL_ADC_Enable(ADC2);
+	LL_ADC_Enable(ADC3);
+}
+

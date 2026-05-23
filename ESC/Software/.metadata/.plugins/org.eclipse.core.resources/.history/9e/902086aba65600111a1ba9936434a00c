@@ -1,0 +1,16 @@
+/*
+ * Delay.h
+ *
+ *  Created on: 23-May-2026
+ *      Author: Vivek chadhuvula
+ */
+
+#ifndef SRC_DELAYS_DELAY_H_
+#define SRC_DELAYS_DELAY_H_
+
+#include "main.h"
+
+void Delay_ms(uint16_t vDelay);
+
+
+#endif /* SRC_DELAYS_DELAY_H_ */

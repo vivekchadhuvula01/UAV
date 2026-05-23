@@ -19,6 +19,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "adc.h"
+#include "dma.h"
 #include "fdcan.h"
 #include "i2c.h"
 #include "rtc.h"
@@ -31,6 +32,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "PWM_Header.h"
+#include "ADC_Header.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -94,6 +96,7 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
+  MX_DMA_Init();
   MX_FDCAN1_Init();
   MX_FDCAN2_Init();
   MX_I2C1_Init();
@@ -102,9 +105,11 @@ int main(void)
   MX_TIM1_Init();
   MX_USART2_UART_Init();
   MX_USB_PCD_Init();
-  MX_ADC2_Init();
-  MX_ADC3_Init();
+  MX_ADC1_Init();
   /* USER CODE BEGIN 2 */
+
+  LL_TIM_DisableCounter(TIM1); /* @INFO: Disable counter during setup */
+  ADC_Init();
   PWM_Settings_Init();
 
   /* USER CODE END 2 */
@@ -116,6 +121,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+	  PWM_Run(&PWM_Settings);
   }
   /* USER CODE END 3 */
 }

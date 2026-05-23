@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Electronic_Speed_Controller/Core/Src/Back_EMF&apos; to &apos;ADC_Sense&apos;" description="Rename resource &apos;Back_EMF&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Src/Back_EMF" name="ADC_Sense" stamp="1779550423618" updateReferences="true"/>
+</session>

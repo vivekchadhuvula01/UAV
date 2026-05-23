@@ -1,0 +1,20 @@
+/*
+ * ADC_Header.h
+ *
+ *  Created on: 23-May-2026
+ *      Author: Vivek chadhuvula
+ */
+
+#ifndef SRC_ADC_SENSE_ADC_HEADER_H_
+#define SRC_ADC_SENSE_ADC_HEADER_H_
+
+#include "main.h"
+
+
+
+/************************Define Function Prototypes******************************************/
+
+void ADC_Init();
+
+
+#endif /* SRC_ADC_SENSE_ADC_HEADER_H_ */

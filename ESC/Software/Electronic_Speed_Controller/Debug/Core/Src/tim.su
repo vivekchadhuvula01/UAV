@@ -1,0 +1,13 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:2214:22:LL_TIM_DisableARRPreload	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:2993:22:LL_TIM_OC_DisableFast	24	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:3045:22:LL_TIM_OC_EnablePreload	24	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:4007:22:LL_TIM_SetTriggerOutput	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:4037:22:LL_TIM_SetTriggerOutput2	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:4057:22:LL_TIM_SetSlaveMode	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:4087:22:LL_TIM_SetTriggerInput	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:4100:22:LL_TIM_EnableMasterSlaveMode	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:6130:22:LL_TIM_DisableIT_TRIG	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_tim.h:6557:22:LL_TIM_DisableDMAReq_TRIG	16	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_bus.h:451:22:LL_AHB2_GRP1_EnableClock	24	static
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_bus.h:1427:22:LL_APB2_GRP1_EnableClock	24	static
+../Core/Src/tim.c:28:6:MX_TIM1_Init	136	static

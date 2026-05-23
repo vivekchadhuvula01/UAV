@@ -1,0 +1,34 @@
+/*
+ * ADC_Source.c
+ *
+ *  Created on: 23-May-2026
+ *      Author: Vivek chadhuvula
+ */
+
+#include "ADC_Header.h"
+
+
+struct ADC_Control ADC_Ctrl;
+
+void ADC_Init()
+{
+	/*start calibration for internal ADC*/
+	HAL_ADCEx_Calibration_Start(hadc, SingleDiff);
+	/*wait till calibration complete*/
+
+
+	/*Initialize ADC's*/
+//	LL_ADC_Enable(ADC2);
+
+
+	/*Initialize ADC_Ctrl variables*/
+	ADC_Ctrl.ADC_PHASE_A = 0;
+	ADC_Ctrl.ADC_PHASE_B = 0;
+	ADC_Ctrl.ADC_PHASE_C = 0;
+}
+
+void ADC_Read_Data(struct ADC_Control *vADC_Ctrl)
+{
+
+}
+
