@@ -786,9 +786,9 @@ void PWM_Settings_Init()
  800075a:	2200      	movs	r2, #0
  800075c:	829a      	strh	r2, [r3, #20]
     /* this parameter is used to stop or start the PWMs*/
-	PWM_Settings.Start_PWM 		 	= 1;
+	PWM_Settings.Start_PWM 		 	= 0;
  800075e:	4b19      	ldr	r3, [pc, #100]	@ (80007c4 <PWM_Settings_Init+0xa0>)
- 8000760:	2201      	movs	r2, #1
+ 8000760:	2200      	movs	r2, #0
  8000762:	761a      	strb	r2, [r3, #24]
 
 	PWM_Settings.Current_Phase 	 	= ESC_Step_0;

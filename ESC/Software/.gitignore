@@ -1,0 +1,34 @@
+# ==========================================
+# STM32 CubeIDE / Eclipse Workspace Artifacts
+# ==========================================
+# Ignores the metadata directory sitting directly in the Software folder
+.metadata/
+**/.metadata/
+**/*.pdom
+**/*.log
+
+# ==========================================
+# Build Artifacts & Output Directories (Inside Electronic_Speed_Controller)
+# ==========================================
+**/Electronic_Speed_Controller/Debug/
+**/Electronic_Speed_Controller/Release/
+**/Electronic_Speed_Controller/build/
+
+# Core toolchain compilation files
+**/*.elf
+**/*.bin
+**/*.hex
+**/*.map
+**/*.list
+**/*.o
+**/*.obj
+**/*.su
+**/*.d
+
+# ==========================================
+# OS & Editor Specific
+# ==========================================
+**/.vscode/
+**/.idea/
+.DS_Store
+Thumbs.db
