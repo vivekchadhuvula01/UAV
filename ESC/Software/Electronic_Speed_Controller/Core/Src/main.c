@@ -111,6 +111,7 @@ int main(void)
   LL_TIM_DisableCounter(TIM1); /* @INFO: Disable counter during setup */
   ADC_Init();
   PWM_Settings_Init();
+  DWT_Init();
 
   /* USER CODE END 2 */
 

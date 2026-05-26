@@ -135,3 +135,14 @@ void PWM_Run(struct PWM_Struct *vPWM_Settings)
 	}
 
 }
+
+
+void Start_Motor(struct PWM_Struct *vPWM_Settings)
+{
+	/*check whether motor is in idle condition or not*/
+	if((vPWM_Settings->vPWM_Cntrs->State == IDLE_STATE) && (vPWM_Settings->Start_PWM == 1))
+	{
+		HAL_ADC_Stop_DMA(&hadc1); /*stop adc dma in starting position*/
+	}
+
+}

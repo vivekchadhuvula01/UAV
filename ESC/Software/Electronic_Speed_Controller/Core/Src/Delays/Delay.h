@@ -21,4 +21,9 @@ void Delay_ms(uint16_t vDelay); /* delay function in ms*/
 
 void Delay_ISR();  /* keep this function in systick_handler */
 
+/*for micro second  we use DWT registers (Data Watchpoint and Trace counter) */
+void DWT_Init(void);
+
+void Delay_us(uint32_t delay);
+
 #endif /* SRC_DELAYS_DELAY_H_ */

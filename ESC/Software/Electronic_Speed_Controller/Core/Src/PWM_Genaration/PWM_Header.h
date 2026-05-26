@@ -9,6 +9,7 @@
 #define SRC_PWM_GENARATION_PWM_HEADER_H_
 
 #include "main.h"
+#include "Delay.h"
 
 /*
  * 3-phase ESC using 6x PWM mode on the DRV8353,
