@@ -51,7 +51,9 @@ Core/Src/PWM_Genaration/PWM_Source.o: \
  ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_utils.h \
  ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_pwr.h \
  ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dma.h \
- ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dmamux.h
+ ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dmamux.h \
+ ../Core/Src/Delays/Delay.h ../Core/Src/ADC_Sense/ADC_Header.h \
+ ../Core/Inc/adc.h ../Core/Inc/main.h
 ../Core/Src/PWM_Genaration/PWM_Header.h:
 ../Core/Inc/main.h:
 ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h:
@@ -105,3 +107,7 @@ Core/Src/PWM_Genaration/PWM_Source.o: \
 ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_pwr.h:
 ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dma.h:
 ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dmamux.h:
+../Core/Src/Delays/Delay.h:
+../Core/Src/ADC_Sense/ADC_Header.h:
+../Core/Inc/adc.h:
+../Core/Inc/main.h:

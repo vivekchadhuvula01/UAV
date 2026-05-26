@@ -10,6 +10,7 @@
 
 #include "main.h"
 #include "Delay.h"
+#include "ADC_Header.h"
 
 /*
  * 3-phase ESC using 6x PWM mode on the DRV8353,
@@ -60,6 +61,7 @@ struct PWM_Control_Counters
 {
 	volatile uint16_t IDLE_State_Delay;
 	volatile Motor_State_t State;
+	volatile uint8_t Steps_Required_to_Start;
 };
 
 extern struct PWM_Control_Counters PWM_Cntrl_Cntr;
@@ -79,8 +81,8 @@ struct PWM_Struct
 	volatile uint16_t INL_B;
 	volatile uint16_t INL_C;
 
-	volatile ESC_Step_t Current_Phase;
-	volatile ESC_Step_t Previous_Phase;
+	volatile ESC_Step_t Current_Step;
+	volatile ESC_Step_t Previous_Step;
 
 	volatile uint8_t Start_PWM;
 

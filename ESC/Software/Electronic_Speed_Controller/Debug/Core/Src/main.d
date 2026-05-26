@@ -54,7 +54,7 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
  ../Core/Inc/fdcan.h ../Core/Inc/i2c.h ../Core/Inc/rtc.h \
  ../Core/Inc/spi.h ../Core/Inc/tim.h ../Core/Inc/usart.h \
  ../Core/Inc/usb.h ../Core/Inc/gpio.h \
- ../Core/Src/PWM_Genaration/PWM_Header.h \
+ ../Core/Src/PWM_Genaration/PWM_Header.h ../Core/Src/Delays/Delay.h \
  ../Core/Src/ADC_Sense/ADC_Header.h
 ../Core/Inc/main.h:
 ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h:
@@ -120,4 +120,5 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
 ../Core/Inc/usb.h:
 ../Core/Inc/gpio.h:
 ../Core/Src/PWM_Genaration/PWM_Header.h:
+../Core/Src/Delays/Delay.h:
 ../Core/Src/ADC_Sense/ADC_Header.h:

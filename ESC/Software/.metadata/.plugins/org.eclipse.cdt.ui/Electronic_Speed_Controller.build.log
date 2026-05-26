@@ -1,4 +1,4 @@
-23:56:44 **** Build of configuration Debug for project Electronic_Speed_Controller ****
+00:49:17 **** Build of configuration Debug for project Electronic_Speed_Controller ****
 make -j8 all 
 arm-none-eabi-gcc "../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DSTM32G474xx -c -I../Core/Inc -I../Drivers/STM32G4xx_HAL_Driver/Inc -I../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I../Drivers/CMSIS/Include -I../Core/Src/PWM_Genaration -I../Core/Src/Delays -I../Core/Src/ADC_Sense -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.d" -MT"Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.o"
 arm-none-eabi-gcc "../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_FULL_LL_DRIVER -DUSE_HAL_DRIVER -DSTM32G474xx -c -I../Core/Inc -I../Drivers/STM32G4xx_HAL_Driver/Inc -I../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I../Drivers/CMSIS/Include -I../Core/Src/PWM_Genaration -I../Core/Src/Delays -I../Core/Src/ADC_Sense -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.d" -MT"Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.o"
@@ -60,11 +60,11 @@ Finished building target: Electronic_Speed_Controller.elf
 arm-none-eabi-size  Electronic_Speed_Controller.elf 
 arm-none-eabi-objdump -h -S Electronic_Speed_Controller.elf  > "Electronic_Speed_Controller.list"
    text	   data	    bss	    dec	    hex	filename
-  32028	     12	   3148	  35188	   8974	Electronic_Speed_Controller.elf
+  30124	     12	   3148	  33284	   8204	Electronic_Speed_Controller.elf
 Finished building: default.size.stdout
  
 Finished building: Electronic_Speed_Controller.list
  
 
-23:56:51 Build Finished. 0 errors, 0 warnings. (took 6s.869ms)
+00:49:27 Build Finished. 0 errors, 0 warnings. (took 10s.747ms)
 
